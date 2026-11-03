@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://150buildcon.vercel.app/sitemap.xml
